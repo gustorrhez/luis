@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medical Business For You - Guía Visual</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: #333;
+            line-height: 1.6;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #4CAF50 0%, #45a049 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: 300;
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 40px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        .section h2 {
+            color: #4CAF50;
+            font-size: 1.8em;
+            margin-bottom: 20px;
+            border-bottom: 3px solid #4CAF50;
+            padding-bottom: 10px;
+        }
+        .requirements {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 30px;
+            margin: 30px 0;
+        }
+        .requirement-card {
+            background: #f8f9fa;
+            border-radius: 15px;
+            padding: 25px;
+            border-left: 5px solid #4CAF50;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+            transition: transform 0.3s ease;
+        }
+        .requirement-card:hover {
+            transform: translateY(-5px);
+        }
+        .requirement-card h3 {
+            color: #4CAF50;
+            margin-top: 0;
+            font-size: 1.4em;
+            display: flex;
+            align-items: center;
+        }
+        .requirement-card .icon {
+            width: 40px;
+            height: 40px;
+            background: #4CAF50;
+            border-radius: 50%;
+            margin-right: 15px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 1.2em;
+        }
+        .cost {
+            background: linear-gradient(135deg, #FF6B6B, #FF8E53);
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-weight: bold;
+            display: inline-block;
+            margin-top: 10px;
+        }
+        .steps {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .step {
+            background: white;
+            border: 2px solid #e0e0e0;
+            border-radius: 15px;
+            padding: 25px;
+            position: relative;
+            transition: all 0.3s ease;
+        }
+        .step:hover {
+            border-color: #4CAF50;
+            box-shadow: 0 5px 20px rgba(76, 175, 80, 0.2);
+        }
+        .step-number {
+            position: absolute;
+            top: -15px;
+            left: 25px;
+            background: #4CAF50;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            font-size: 1.2em;
+        }
+        .step h3 {
+            color: #4CAF50;
+            margin-top: 10px;
+            font-size: 1.3em;
+        }
+        .step p {
+            margin-bottom: 0;
+        }
+        .final-result {
+            background: linear-gradient(135deg, #4CAF50, #45a049);
+            color: white;
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+        }
+        .final-result h3 {
+            margin-top: 0;
+            font-size: 1.8em;
+        }
+        .checklist {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 15px;
+            margin-top: 20px;
+        }
+        .check-item {
+            background: rgba(255,255,255,0.2);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+        }
+        .check-item::before {
+            content: "✓";
+            margin-right: 10px;
+            font-size: 1.2em;
+            font-weight: bold;
+        }
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            border-top: 1px solid #e0e0e0;
+        }
+        .footer p {
+            margin: 0;
+            font-size: 1.1em;
+            color: #666;
+        }
+        .footer .signature {
+            margin-top: 15px;
+            font-weight: bold;
+            color: #4CAF50;
+            font-size: 1.2em;
+        }
+        @media (max-width: 768px) {
+            .requirements {
+                grid-template-columns: 1fr;
+            }
+            .header h1 {
+                font-size: 2em;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Medical Business For You</h1>
+            <p>Guía Completa para Digitalizar tu Empresa</p>
+        </div>
+
+        <div class="content">
+            <div class="section">
+                <h2>¿Qué Necesitamos Para Tener tu Negocio en Línea?</h2>
+                <div class="requirements">
+                    <div class="requirement-card">
+                        <h3><span class="icon">🌐</span> Dominio</h3>
+                        <p><strong>Tu dirección en internet</strong></p>
+                        <p>Debe ser fácil de recordar, claro de entender y relacionado con tu negocio.</p>
+                        <p><strong>Proveedores:</strong> <a href="https://www.godaddy.com" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">GoDaddy.com</a> o <a href="https://www.akky.mx" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Akky.mx</a></p>
+                    </div>
+
+                    <div class="requirement-card">
+                        <h3><span class="icon">📧</span> Correo Empresarial</h3>
+                        <p><strong>Tu email profesional</strong></p>
+                        <p>Un correo con tu propio dominio te da credibilidad profesional y evita el spam.</p>
+                        <p><strong>Recomendación:</strong> Google Workspace</p>
+                        <div class="cost">$130 MXN/mes por cuenta</div>
+                    </div>
+
+                    <div class="requirement-card">
+                        <h3><span class="icon">🏠</span> Hosting</h3>
+                        <p><strong>El lugar donde vive tu sitio web</strong></p>
+                        <p>Espacio en internet donde se guarda toda la información de tu página web.</p>
+                        <p><strong>Recomendación:</strong> <a href="https://systeme.io/es?sa=sa010805048339daaaff120d3b59ac07be94b7d156" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Systeme.io</a></p>
+                        <div class="cost">$17 USD/mes o $170 USD/año</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <h2>Pasos Para Digitalizar Medical Business For You</h2>
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <h3>Comprar tu Dominio</h3>
+                        <p>Registro en <a href="https://www.godaddy.com" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">GoDaddy.com</a> o <a href="https://www.akky.mx" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Akky.mx</a>. Te ayudo a encontrar el nombre perfecto basado en cómo te comunicas con tus clientes.</p>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <h3>Configurar tu Correo Empresarial</h3>
+                        <p>Te ayudo a configurar tu Google Workspace sin costo adicional. Con esto ya puedes crear tu cuenta bancaria empresarial.</p>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <h3>Contratar tu Hosting</h3>
+                        <p>Registro y configuración en <a href="https://systeme.io/es?sa=sa010805048339daaaff120d3b59ac07be94b7d156" target="_blank" style="color: #4CAF50; text-decoration: none; font-weight: bold;">Systeme.io</a> con todas las herramientas necesarias para vender en línea.</p>
+                    </div>
+
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <h3>Crear tu Sitio Web</h3>
+                        <p>Conversamos sobre tus servicios, productos, proceso de ventas y tu experiencia en Interacoustics A/S para crear un sitio que convierta visitantes en clientes.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="section">
+                <div class="final-result">
+                    <h3>🎉 Resultado Final</h3>
+                    <p>Al completar estos pasos tendrás un negocio completamente digitalizado:</p>
+                    <div class="checklist">
+                        <div class="check-item">Sitio web profesional</div>
+                        <div class="check-item">Correo empresarial</div>
+                        <div class="check-item">Cuenta bancaria empresarial</div>
+                        <div class="check-item">Proyecto listo para vender en internet</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>Avísame cualquier duda y la vamos aclarando.</p>
+            <p>¡Saludos!</p>
+            <div class="signature">Gustavo Torres Hernández</div>
+        </div>
+    </div>
+</body>
+</html>
